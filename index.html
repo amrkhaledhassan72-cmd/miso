@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MISO | Western Food Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div id="loader">
+      <div class="logo big">MIS<span>O</span></div>
+    </div>
+    <div id="progress"></div>
+    <div class="announce">
+      <div class="marquee">
+        🔥 SPECIAL OFFER TODAY — 30% OFF ALL BURGERS 🔥 FREE FRIES WITH EVERY
+        COMBO 🔥 SPECIAL OFFER TODAY — 30% OFF ALL BURGERS 🔥 FREE FRIES WITH
+        EVERY COMBO
+      </div>
+    </div>
+    <header id="nav">
+      <a href="#home" class="logo"
+        ><b>M</b>IS<span>O</span><small>WESTERN FOOD</small></a
+      >
+      <button id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+      <nav id="links">
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#menu">Menu</a><a href="#offers">Offers</a
+        ><a href="#reviews">Reviews</a><a href="#contact">Contact</a
+        ><a href="#popular" class="btn sm"
+          >Order Now <span id="cartCount">0</span></a
+        >
+      </nav>
+    </header>
+    <section id="home" class="hero">
+      <div class="bgword">MISO</div>
+      <div class="hero-text">
+        <p class="tag">WESTERN FOOD RESTAURANT</p>
+        <h1 class="logo huge"><b>M</b>IS<span>O</span></h1>
+        <h2>TASTE THE <em>GOOD SIDE</em> OF LIFE</h2>
+        <p>
+          Flame-grilled burgers, stone-baked pizza and slow-cooked steaks made
+          with fresh ingredients and a lot of fire.
+        </p>
+        <div class="row">
+          <a href="#menu" class="btn">Explore Our Menu</a
+          ><a href="#popular" class="btn ghost">Order Now</a>
+        </div>
+        <div class="stats">
+          <div><b data-count="15000">0</b>Happy Guests</div>
+          <div><b data-count="40">0</b>Dishes</div>
+          <div><b data-count="12">0</b>Awards</div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img data-k="burger" data-w="900" alt="Premium burger" /><img
+          class="float f1"
+          data-k="fries"
+          data-w="300"
+          alt=""
+        /><img class="float f2" data-k="shake" data-w="300" alt="" /><span
+          class="badge"
+          >★ 4.9</span
+        >
+      </div>
+    </section>
+    <section class="features">
+      <div class="card reveal">
+        <i>🥬</i>
+        <h3>Fresh Ingredients</h3>
+        <p>Sourced daily.</p>
+      </div>
+      <div class="card reveal">
+        <i>🏆</i>
+        <h3>Premium Quality</h3>
+        <p>Prime cuts only.</p>
+      </div>
+      <div class="card reveal">
+        <i>👨‍🍳</i>
+        <h3>Expert Chefs</h3>
+        <p>Years of craft.</p>
+      </div>
+      <div class="card reveal">
+        <i>⚡</i>
+        <h3>Fast Service</h3>
+        <p>Hot in minutes.</p>
+      </div>
+    </section>
+    <section id="popular" class="sec">
+      <h2 class="title">Popular <em>Dishes</em></h2>
+      <div class="grid" id="popularGrid"></div>
+    </section>
+    <section id="about" class="sec split">
+      <div class="imgs reveal">
+        <img data-k="interior" data-w="800" alt="MISO interior" /><img
+          data-k="steak"
+          data-w="500"
+          alt="Steak"
+        />
+      </div>
+      <div class="reveal">
+        <h2 class="title left">About <em>MISO</em></h2>
+        <p>
+          MISO started as a tiny grill with one rule: never compromise on
+          flavor. Today we serve Western classics with bold fire, fresh produce
+          and honest hospitality.
+        </p>
+        <p>Every burger is hand-pressed, every sauce made in-house.</p>
+        <a href="#menu" class="btn">See The Menu</a>
+      </div>
+    </section>
+    <section id="offers" class="sec dark">
+      <h2 class="title">Special <em>Offers</em></h2>
+      <div class="grid two">
+        <article class="offer reveal">
+          <span class="disc">-30%</span
+          ><img data-k="burger" data-w="700" alt="" />
+          <h3>Double Beef Deal</h3>
+          <a href="#popular" class="btn sm">Order Now</a>
+        </article>
+        <article class="offer red reveal">
+          <span class="disc">2 FOR 1</span
+          ><img data-k="pizza" data-w="700" alt="" />
+          <h3>Pizza Night</h3>
+          <a href="#popular" class="btn sm">Order Now</a>
+        </article>
+      </div>
+    </section>
+    <section class="parallax" data-bg="interior">
+      <h2>FOOD IS AN <em>EXPERIENCE</em></h2>
+    </section>
+    <section id="menu" class="sec">
+      <h2 class="title">Our <em>Menu</em></h2>
+      <div class="tabs" id="tabs"></div>
+      <div class="grid" id="menuGrid"></div>
+    </section>
+    <section class="sec why">
+      <h2 class="title">Why Choose <em>MISO</em></h2>
+      <div class="grid four">
+        <div class="card reveal">
+          <i>🔥</i>
+          <h3>Flame Grilled</h3>
+        </div>
+        <div class="card reveal">
+          <i>🌿</i>
+          <h3>No Preservatives</h3>
+        </div>
+        <div class="card reveal">
+          <i>🚚</i>
+          <h3>Fast Delivery</h3>
+        </div>
+        <div class="card reveal">
+          <i>💛</i>
+          <h3>Made With Love</h3>
+        </div>
+      </div>
+    </section>
+    <section id="reviews" class="sec dark">
+      <h2 class="title">Customer <em>Reviews</em></h2>
+      <div class="slider">
+        <div class="slides" id="slides"></div>
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+    <section class="sec">
+      <h2 class="title">Food <em>Gallery</em></h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+    <section class="news">
+      <h2>Join the <em>MISO</em> Club</h2>
+      <form id="newsForm" novalidate>
+        <input
+          type="email"
+          id="email"
+          placeholder="Your email"
+          aria-label="Email"
+        /><button class="btn">Subscribe</button>
+      </form>
+      <p id="newsMsg"></p>
+    </section>
+    <section id="contact" class="sec split">
+      <div>
+        <h2 class="title left">Contact & <em>Location</em></h2>
+        <p>
+          📍 123 Demo Street, Alexandria (Demo)<br />📞 +20 000 000 0000
+          (Demo)<br />✉️ hello@miso-demo.example
+        </p>
+        <p><b>Hours:</b> Sun–Thu 12pm–12am · Fri–Sat 1pm–2am</p>
+        <p class="social">
+          <a href="#">Facebook</a><a href="#">Instagram</a
+          ><a href="#">TikTok</a>
+        </p>
+      </div>
+      <img data-k="interior" data-w="700" alt="" class="round" />
+    </section>
+    <footer>
+      <div class="logo huge"><b>M</b>IS<span>O</span></div>
+      <nav>
+        <a href="#home">Home</a><a href="#menu">Menu</a
+        ><a href="#offers">Offers</a><a href="#contact">Contact</a>
+      </nav>
+      <p>© 2026 MISO. Demo website.</p>
+      <p class="sig">Designed & Developed by <a href="#">Amr Khaled</a></p>
+    </footer>
+    <button id="top" aria-label="Back to top">↑</button>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
